@@ -1,3 +1,5 @@
+# Message in a bot
+
 **Group members**
 * 178263 Callegari Giacomo
 * 180683 Molignoni Fabio
@@ -45,6 +47,8 @@ L'utente può mettersi in contatto con il creatore dell'annuncio
 L'utente può filtrare le ricerche per luogo
 L'utente può ricevere messaggi riguardanti gli annunci pubblicati
 L'utente può salvare gli annunci visti
+L'utente può votare un annuncio
+
 
 Comunicazione
 Waffle, Gruppo Telegram
