@@ -9,6 +9,7 @@
 
 ## Vision
 Reperire informazioni utili in ambito universitario è spesso difficile. _Message In A Bot_ si pone l'obiettivo di facilitare la diffusione di annunci, notizie, eventi e tutto ciò che, fino a questo momento, era destinato ad una confusionaria bacheca.
+
 Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale e la suddivisione in categorie permetteranno di reperire l'informazione ricercata in brevissimo tempo.
 
 ### Final demo
