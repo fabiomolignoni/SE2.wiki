@@ -22,8 +22,9 @@ Durante la demo verranno mostrate le principali funzionalità dell'applicazione:
 * eliminazione di un annuncio
 
 ### Acceptance strategy
+L'applicazione verrà presentata ad un insieme di utenti che frequentano l'università, a cui verrà richiesto di eseguire funzioni base (iscrizione e accesso al sito, ricerca ed inserimento di un annuncio)
 
-**Components/Architecture**
+## Components/Architecture
 
 | Applicazione | Utilizzo |
 | ------------ | -------- |
@@ -43,7 +44,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | ---------- | ---------- |
 | L'utente può iscriversi alla piattaforma | 1 |
 | L'utente può effettuare l'accesso alla piattaforma | 1 |
-| L'utente può inserire un post, che può essere un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento o pubblicità per un evento. | 1 |
+| L'utente può inserire un annuncio, che può essere un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento o pubblicità per un evento. | 1 |
 | L'utente può inserire delle immagini relative all'annuncio. | 1 |
 | L'utente può cancellare un annuncio | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
