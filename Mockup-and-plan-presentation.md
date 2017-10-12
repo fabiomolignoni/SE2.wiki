@@ -1,58 +1,73 @@
-# Message in a bot
+# Message In A Bot
 
-**Group members**
-* 178263 Callegari Giacomo
-* 180683 Molignoni Fabio
-* 180362 Schmidt Davide
+### Group members
+| Matricola | Nome  | Cognome | Indirizzo email |
+| ------------- | ------------- | ------------- | ------------- |
+| 178263 | Giacomo | Callegari | giacomo.callegari@studenti.unitn.it |
+| 180362 | Davide | Schmidt | davide.schmidt@studenti.unitn.it |
+| 180683 | Fabio | Molignoni | fabio.molignoni@studenti.unitn.it |
 
-**Vision**
+## Vision
+Reperire informazioni utili in ambito universitario è spesso difficile. _Message In A Bot_ si pone l'obiettivo di facilitare la diffusione di annunci, notizie, eventi e tutto ciò che, fino a questo momento, era destinato ad una confusionaria bacheca.
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano.
 
-Idea validated (Mockup or short descriptive video)
-Purpose and main features defined (short statements, bullets, similar to product description)
-Content for final demo defined
+### Final demo
+Durante la demo verranno mostrate le principali funzionalità dell'applicazione:
+* iscrizione al sito
+* accesso al sito
+* ricerca
+* ricerca con filtro
+* inserimento di un annuncio
+* eliminazione di un annuncio
 
-From this part it must be clear:
-Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
-Who is going to use the system?
-Acceptance strategy
+### Acceptance strategy
 
 **Components/Architecture**
 
-NodeJs server
-Diagflow Bot API
-MongoDB DB
-Heroku Deployment back-end
-mLab hosting database
-gitHub wiki hosting webpages
+| Applicazione | Utilizzo |
+| ------------ | -------- |
+| Node.js | Server |
+| Diagflow | API Bot |
+| MongoDB | Database |
+| Heroku | Deploy Server |
+| mLab | Hosting Database |
+| GitHub Pages | Hosting pagine |
 
-**Organization**
-strategia branching: Gitflow Workflow 
+## Organization
+### Branching
+La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigma GitFlow Workflow.
 
-V1
-L'utente può iscriversi alla piattaforma
-L'utente può inserire un annuncio di ricerca di alloggio
-L'utente può inserire una richiesta di vendita libri
-L'utente può inserire una richiesta di acquisto libri
-L'utente può inserire un'offerta di lavoro
-L'utente può inserire una segnalazione di smarrimento
-L'utente può inserire delle immagini relative all'annuncio
-L'utente può inserire pubblicità relative ad un evento
-L'utente può cancellare un annuncio
-L'utente può cancellarsi dalla piattaforma
-L'utente può modificare gli annunci creati
-L'utente può filtrare le ricerche per categoria
+### User stories
+| User story | N. Release |
+| ---------- | ---------- |
+| L'utente può iscriversi alla piattaforma | 1 |
+| L'utente può inserire un annuncio di ricerca di alloggio | 1 |
+| L'utente può inserire una richiesta di vendita libri | 1 |
+| L'utente può inserire una richiesta di acquisto libri | 1 |
+| L'utente può inserire un'offerta di lavoro  | 1 |
+| L'utente può inserire un annuncio di ricerca di alloggio | 1 |
+| L'utente può inserire una richiesta di vendita libri | 1 |
+| L'utente può inserire una richiesta di acquisto libri | 1 |
+| L'utente può inserire un'offerta di lavoro | 1 |
+| L'utente può inserire una segnalazione di smarrimento | 1 |
+| L'utente può inserire delle immagini relative all'annuncio | 1 |
+| L'utente può inserire pubblicità relative ad un evento | 1 |
+| L'utente può cancellare un annuncio | 1 |
+| L'utente può cancellarsi dalla piattaforma | 1 |
+| L'utente può modificare gli annunci creati | 1 |
+| L'utente può filtrare le ricerche per categoria | 1 |
+| L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
+| L'utente può filtrare le ricerche per luogo | 2 |
+| L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
+| L'utente può salvare gli annunci visti | 2 |
+| L'utente può votare un annuncio | 2 |
 
-V2
-L'utente può mettersi in contatto con il creatore dell'annuncio 
-L'utente può filtrare le ricerche per luogo
-L'utente può ricevere messaggi riguardanti gli annunci pubblicati
-L'utente può salvare gli annunci visti
-L'utente può votare un annuncio
 
+### Comunicazione
+La comunicazione all'interno del team avverrà tramite Waffle e attraverso un gruppo Telegram
 
-Comunicazione
-Waffle, Gruppo Telegram
+### Suddivisione compiti
 
-Front-End: Davide
-Server: Fabio
-Database: Giacomo
+| Front-End | Davide |
+| Server | Fabio |
+| Database | Giacomo |
