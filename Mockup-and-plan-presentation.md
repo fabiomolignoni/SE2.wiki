@@ -1,4 +1,9 @@
-Vision
+**Group members**
+Callegari Giacomo
+Molignoni Fabio
+Schmidt Davide
+
+**Vision**
 
 Idea validated (Mockup or short descriptive video)
 Purpose and main features defined (short statements, bullets, similar to product description)
@@ -10,18 +15,19 @@ Who is going to use the system?
 Acceptance strategy
  
 
-Components/Architecture
+**Components/Architecture**
 
 How to build it, using which components / APIs
 
-Organization
+**Organization**
 
 Github Repository set up
 Branching strategy agreed
 Stories defined and mapped to 2 releases
 Agreed means of communication inside the team (eg, google group)
 You have identified who does what in the project
-Delivery
+
+**Delivery**
 
 All this information must be accessible from a web page (you can use a github wiki or whatever you like)
 Link to this web page is inserted into the form we ask you to fill
