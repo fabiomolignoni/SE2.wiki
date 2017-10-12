@@ -9,7 +9,7 @@
 
 ## Vision
 Reperire informazioni utili in ambito universitario è spesso difficile. _Message In A Bot_ si pone l'obiettivo di facilitare la diffusione di annunci, notizie, eventi e tutto ciò che, fino a questo momento, era destinato ad una confusionaria bacheca.
-Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano.
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale e la suddivisione in categorie permetteranno di reperire l'informazione ricercata in brevissimo tempo.
 
 ### Final demo
 Durante la demo verranno mostrate le principali funzionalità dell'applicazione:
@@ -41,17 +41,9 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | User story | N. Release |
 | ---------- | ---------- |
 | L'utente può iscriversi alla piattaforma | 1 |
-| L'utente può inserire un annuncio di ricerca di alloggio | 1 |
-| L'utente può inserire una richiesta di vendita libri | 1 |
-| L'utente può inserire una richiesta di acquisto libri | 1 |
-| L'utente può inserire un'offerta di lavoro  | 1 |
-| L'utente può inserire un annuncio di ricerca di alloggio | 1 |
-| L'utente può inserire una richiesta di vendita libri | 1 |
-| L'utente può inserire una richiesta di acquisto libri | 1 |
-| L'utente può inserire un'offerta di lavoro | 1 |
-| L'utente può inserire una segnalazione di smarrimento | 1 |
-| L'utente può inserire delle immagini relative all'annuncio | 1 |
-| L'utente può inserire pubblicità relative ad un evento | 1 |
+| L'utente può effettuare l'accesso alla piattaforma | 1 |
+| L'utente può inserire un post, che può essere un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento o pubblicità per un evento. | 1 |
+| L'utente può inserire delle immagini relative all'annuncio. | 1 |
 | L'utente può cancellare un annuncio | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
@@ -68,6 +60,8 @@ La comunicazione all'interno del team avverrà tramite Waffle e attraverso un gr
 
 ### Suddivisione compiti
 
+| Compito | Studente |
+| ------- | -------- |
 | Front-End | Davide |
 | Server | Fabio |
 | Database | Giacomo |
