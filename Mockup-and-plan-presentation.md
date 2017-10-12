@@ -1,8 +1,7 @@
 **Group members**
-
-178263 Callegari Giacomo
-180683 Molignoni Fabio
-180362 Schmidt Davide
+* 178263 Callegari Giacomo
+* 180683 Molignoni Fabio
+* 180362 Schmidt Davide
 
 **Vision**
 
@@ -14,22 +13,42 @@ From this part it must be clear:
 Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
 Who is going to use the system?
 Acceptance strategy
- 
 
 **Components/Architecture**
 
-How to build it, using which components / APIs
+NodeJs server
+Diagflow Bot API
+MongoDB DB
+Heroku Deployment back-end
+mLab hosting database
+gitHub wiki hosting webpages
 
 **Organization**
+strategia branching: Gitflow Workflow 
 
-Github Repository set up
-Branching strategy agreed
-Stories defined and mapped to 2 releases
-Agreed means of communication inside the team (eg, google group)
-You have identified who does what in the project
+V1
+L'utente può iscriversi alla piattaforma
+L'utente può inserire un annuncio di ricerca di alloggio
+L'utente può inserire una richiesta di vendita libri
+L'utente può inserire una richiesta di acquisto libri
+L'utente può inserire un'offerta di lavoro
+L'utente può inserire una segnalazione di smarrimento
+L'utente può inserire delle immagini relative all'annuncio
+L'utente può inserire pubblicità relative ad un evento
+L'utente può cancellare un annuncio
+L'utente può cancellarsi dalla piattaforma
+L'utente può modificare gli annunci creati
+L'utente può filtrare le ricerche per categoria
 
-**Delivery**
+V2
+L'utente può mettersi in contatto con il creatore dell'annuncio 
+L'utente può filtrare le ricerche per luogo
+L'utente può ricevere messaggi riguardanti gli annunci pubblicati
+L'utente può salvare gli annunci visti
 
-All this information must be accessible from a web page (you can use a github wiki or whatever you like)
-Link to this web page is inserted into the form we ask you to fill
-Contribution of each team member stated
+Comunicazione
+Waffle, Gruppo Telegram
+
+Front-End: Davide
+Server: Fabio
+Database: Giacomo
