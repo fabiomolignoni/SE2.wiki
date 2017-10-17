@@ -59,7 +59,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può filtrare le ricerche per luogo | 2 |
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
 | L'utente può salvare gli annunci visti | 2 |
-| L'utente può votare un annuncio | 2 |
+| L'utente può votare l'inserzionista | 2 |
 
 
 ### Comunicazione
