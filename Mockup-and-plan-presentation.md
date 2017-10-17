@@ -9,13 +9,13 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 
 ## Vision
 
-![Risultati](https://i.imgur.com/2H8Z1Ag.png)
+![Risultati](https://i.imgur.com/DzmvAXA.png)
 * Attraverso il bot è possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
 * È possibile filtrare la ricerca attraverso i comandi laterali
-![Prodotto](https://i.imgur.com/DSW7vjm.png)
+![Prodotto](https://i.imgur.com/LxRvRuA.png)
 * Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
 * È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
-![Profilo](https://i.imgur.com/Jmt46cf.png)
+![Profilo](https://i.imgur.com/0KQrrLS.png)
 * La sezione "Le mie conversazioni" permette di gestire i messaggi privati
 * La sezione "I miei annunci" permette di gestire gli annunci creati (modificandoli o eliminandoli)
 
@@ -24,8 +24,9 @@ L'utente può consultare il sito attraverso la comunicazione con un bot, scriven
 * annunci da cercare (es: "appartamento in centro a Trento")
 * profili da visualizzare (es: "visualizza il profilo di Mario Rossi")
 * valutazioni dei venditori (es: "assegna 4.5/5 a Mario Rossi")
-* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con il seguente testo: "Ci vediamo domani in atrio"")
+* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con il scritto: "Ci vediamo domani in atrio"")
 * creazione/modifica/cancellazione degli annunci (es: " Crea un annuncio con titolo "Ripetizioni di Fisica 1", descrizione "Offro ripetizioni per ragazzi e ragazze del primo anno" e prezzo:10€")
+
 Tali funzionalità potranno essere eseguite anche con la normale navigazione del sito.
 Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne o entrare in contatto con un venditore.
 Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email utilizzato durante la fase di registrazione.
