@@ -24,7 +24,7 @@ L'utente può consultare il sito attraverso la comunicazione con un bot, scriven
 * annunci da cercare (es: "appartamento in centro a Trento")
 * profili da visualizzare (es: "visualizza il profilo di Mario Rossi")
 * valutazioni dei venditori (es: "assegna 4.5/5 a Mario Rossi")
-* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con il scritto: "Ci vediamo domani in atrio"")
+* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con scritto: "Ci vediamo domani in atrio"")
 * creazione/modifica/cancellazione degli annunci (es: " Crea un annuncio con titolo "Ripetizioni di Fisica 1", descrizione "Offro ripetizioni per ragazzi e ragazze del primo anno" e prezzo:10€")
 
 Tali funzionalità potranno essere eseguite anche con la normale navigazione del sito.
