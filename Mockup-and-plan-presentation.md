@@ -9,7 +9,7 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 
 ## Vision
 
-![Risultati](https://i.imgur.com/DzmvAXA.png)
+![Risultati](https://i.imgur.com/klbPyNn.png)
 * Attraverso il bot è possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
 * È possibile filtrare la ricerca attraverso i comandi laterali
 ![Prodotto](https://i.imgur.com/LxRvRuA.png)
@@ -63,6 +63,8 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può inserire un annuncio, che può essere un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento o pubblicità per un evento. | 1 |
 | L'utente può inserire delle immagini relative all'annuncio. | 1 |
 | L'utente può cancellare un annuncio | 1 |
+| L'utente può visualizzare un annuncio | 1 |
+| L'utente può visualizzare gli ultimi annunci inseriti nella pagina principale del sito | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
 | L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
