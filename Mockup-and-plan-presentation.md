@@ -12,10 +12,10 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 ![Risultati](https://i.imgur.com/7ZlrN4u.png)
 * Attraverso il bot verranno visualizzati i risultati della ricerca 
 * È possibile filtrare la ricerca attraverso i comandi laterali
-![Prodotto](https://i.imgur.com/wrtRm6T.png)
+![Prodotto](https://i.imgur.com/rZInoZJ.png)
 * Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
 * È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
-![Profilo](https://i.imgur.com/rZInoZJ.png)
+![Profilo](https://i.imgur.com/wrtRm6T.png)
 * La sezione "Le mie conversazioni" permette di gestire i messaggi privati
 
 ### Final demo
