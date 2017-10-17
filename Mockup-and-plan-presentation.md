@@ -1,5 +1,5 @@
 # Message In A Bot
-
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale e la suddivisione in categorie permetteranno di reperire l'informazione ricercata in brevissimo tempo.
 ### Group members
 | Matricola | Nome  | Cognome | Indirizzo email |
 | ------------- | ------------- | ------------- | ------------- |
@@ -8,11 +8,16 @@
 | 180683 | Fabio | Molignoni | fabio.molignoni@studenti.unitn.it |
 
 ## Vision
+* Attraverso il bot è possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
 ![Risultati](https://i.imgur.com/7ZlrN4u.png)
-Reperire informazioni utili in ambito universitario è spesso difficile. _Message In A Bot_ si pone l'obiettivo di facilitare la diffusione di annunci, notizie, eventi e tutto ciò che, fino a questo momento, era destinato ad una confusionaria bacheca.
-![Profilo](https://i.imgur.com/rZInoZJ.png)
-Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale e la suddivisione in categorie permetteranno di reperire l'informazione ricercata in brevissimo tempo.
+* Attraverso il bot verranno visualizzati i risultati della ricerca 
+* È possibile filtrare la ricerca attraverso i comandi laterali
 ![Prodotto](https://i.imgur.com/wrtRm6T.png)
+* Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
+* È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
+![Profilo](https://i.imgur.com/rZInoZJ.png)
+* La sezione "Le mie conversazioni" permette di gestire i messaggi privati
+
 ### Final demo
 Durante la demo verranno mostrate le principali funzionalità dell'applicazione:
 * iscrizione al sito
