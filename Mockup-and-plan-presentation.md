@@ -8,27 +8,36 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 | 180683 | Fabio | Molignoni | fabio.molignoni@studenti.unitn.it |
 
 ## Vision
+
+![Risultati](https://i.imgur.com/2H8Z1Ag.png)
 * Attraverso il bot è possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
-![Risultati](https://i.imgur.com/7ZlrN4u.png)
-* Attraverso il bot verranno visualizzati i risultati della ricerca 
 * È possibile filtrare la ricerca attraverso i comandi laterali
-![Prodotto](https://i.imgur.com/cx6cmpk.png)
+![Prodotto](https://i.imgur.com/DSW7vjm.png)
 * Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
 * È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
-![Profilo](https://i.imgur.com/qBp5rMe.png)
+![Profilo](https://i.imgur.com/Jmt46cf.png)
 * La sezione "Le mie conversazioni" permette di gestire i messaggi privati
+* La sezione "I miei annunci" permette di gestire gli annunci creati (modificandoli o eliminandoli)
+
+### Acceptance strategy
+L'utente può consultare il sito attraverso la comunicazione con un bot, scrivendo nella barra di ricerca posta nella parte alta dell'interfaccia. Potrà scrivere:
+* annunci da cercare (es: "appartamento in centro a Trento")
+* profili da visualizzare (es: "visualizza il profilo di Mario Rossi")
+* valutazioni dei venditori (es: "assegna 4.5/5 a Mario Rossi")
+* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con il seguente testo: "Ci vediamo domani in atrio"")
+* creazione/modifica/cancellazione degli annunci (es: " Crea un annuncio con titolo "Ripetizioni di Fisica 1", descrizione "Offro ripetizioni per ragazzi e ragazze del primo anno" e prezzo:10€")
+Tali funzionalità potranno essere eseguite anche con la normale navigazione del sito.
+Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne o entrare in contatto con un venditore.
+Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email utilizzato durante la fase di registrazione.
 
 ### Final demo
-Durante la demo verranno mostrate le principali funzionalità dell'applicazione:
+Durante la demo della prima release verranno mostrate le principali funzionalità dell'applicazione:
 * iscrizione al sito
 * accesso al sito
 * ricerca
 * ricerca con filtro
 * inserimento di un annuncio
 * eliminazione di un annuncio
-
-### Acceptance strategy
-L'applicazione verrà presentata ad un insieme di utenti che frequentano l'università, a cui verrà richiesto di eseguire funzioni base (iscrizione e accesso al sito, ricerca ed inserimento di un annuncio)
 
 ## Components/Architecture
 
@@ -44,7 +53,7 @@ L'applicazione verrà presentata ad un insieme di utenti che frequentano l'unive
 ## Organization
 ### Branching
 La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigma GitFlow Workflow.
-
+![GitFlow](https://i.imgur.com/Xm3iJIF.png)
 ### User stories
 | User story | N. Release |
 | ---------- | ---------- |
@@ -61,6 +70,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può salvare gli annunci visti | 2 |
 | L'utente può votare l'inserzionista | 2 |
 
+Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito).
 
 ### Comunicazione
 La comunicazione all'interno del team avverrà tramite Waffle e attraverso un gruppo Telegram
