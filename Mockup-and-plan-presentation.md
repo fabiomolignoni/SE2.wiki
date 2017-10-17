@@ -1,5 +1,5 @@
 # Message In A Bot
-Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale e la suddivisione in categorie permetteranno di reperire l'informazione ricercata in brevissimo tempo.
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale permette di reperire l'informazione ricercata in brevissimo tempo.
 ### Group members
 | Matricola | Nome  | Cognome | Indirizzo email |
 | ------------- | ------------- | ------------- | ------------- |
@@ -55,7 +55,6 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può cancellare un annuncio | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
-| L'utente può filtrare le ricerche per categoria | 1 |
 | L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
 | L'utente può filtrare le ricerche per luogo | 2 |
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
