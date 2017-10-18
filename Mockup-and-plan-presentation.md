@@ -22,14 +22,7 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 * La sezione "Annunci salvati" permette di visualizzare gli annunci salvati
 
 ### Acceptance strategy
-L'utente può consultare il sito attraverso la comunicazione con un bot, scrivendo nella barra di ricerca posta nella parte alta dell'interfaccia. Potrà scrivere:
-* annunci da cercare (es: "appartamento in centro a Trento")
-* profili da visualizzare (es: "visualizza il profilo di Mario Rossi")
-* valutazioni dei venditori (es: "assegna 4.5/5 a Mario Rossi")
-* messaggi privati da inviare (es: "invia un messaggio a Mario Rossi con scritto: "Ci vediamo domani in atrio"")
-* creazione/modifica/cancellazione degli annunci (es: " Crea un annuncio con titolo "Ripetizioni di Fisica 1", descrizione "Offro ripetizioni per ragazzi e ragazze del primo anno" e prezzo:10€")
-
-Tali funzionalità potranno essere eseguite anche con la normale navigazione del sito.
+L'utente può consultare il sito e cercare un annuncio tramite la searchbar. Appariranno i post presenti nel sistema che sono correlate alla ricerca effettuata. L'utente può selezionare un'inserzione ed eventualmente contattare il creatore.  
 Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne o entrare in contatto con un venditore.
 Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email e il numero di telefono.
 
@@ -69,6 +62,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può visualizzare gli ultimi annunci inseriti nella pagina principale del sito | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
+| L'utente può commentare un annuncio | 1 |
 | L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
 | L'utente può filtrare le ricerche per luogo | 2 |
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
