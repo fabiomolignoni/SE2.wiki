@@ -1,5 +1,5 @@
 # Message In A Bot
-Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. L'interazione con un bot testuale permette di reperire l'informazione ricercata in brevissimo tempo.
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. 
 ### Group members
 | Matricola | Nome  | Cognome | Indirizzo email |
 | ------------- | ------------- | ------------- | ------------- |
@@ -10,14 +10,16 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 ## Vision
 
 ![Risultati](https://i.imgur.com/klbPyNn.png)
-* Attraverso il bot è possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
+* È possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
+* Google Cloud Natural Language API permette di mostrare solo gli annunci rilevanti
 * È possibile filtrare la ricerca attraverso i comandi laterali
-![Prodotto](https://i.imgur.com/LxRvRuA.png)
+![Prodotto](https://i.imgur.com/QZ7tjn5.png)
 * Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
 * È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
-![Profilo](https://i.imgur.com/0KQrrLS.png)
+![Profilo](https://i.imgur.com/WVcmiZa.png)
 * La sezione "Le mie conversazioni" permette di gestire i messaggi privati
 * La sezione "I miei annunci" permette di gestire gli annunci creati (modificandoli o eliminandoli)
+* La sezione "Annunci salvati" permette di visualizzare gli annunci salvati
 
 ### Acceptance strategy
 L'utente può consultare il sito attraverso la comunicazione con un bot, scrivendo nella barra di ricerca posta nella parte alta dell'interfaccia. Potrà scrivere:
@@ -29,7 +31,7 @@ L'utente può consultare il sito attraverso la comunicazione con un bot, scriven
 
 Tali funzionalità potranno essere eseguite anche con la normale navigazione del sito.
 Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne o entrare in contatto con un venditore.
-Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email utilizzato durante la fase di registrazione.
+Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email e il numero di telefono.
 
 ### Final demo
 Durante la demo della prima release verranno mostrate le principali funzionalità dell'applicazione:
@@ -45,7 +47,7 @@ Durante la demo della prima release verranno mostrate le principali funzionalit�
 | Applicazione | Utilizzo |
 | ------------ | -------- |
 | Node.js | Server |
-| Diagflow | API Bot |
+| Cloud Natural Language API | API elaborazione richiesta |
 | MongoDB | Database |
 | Heroku | Deploy Server |
 | mLab | Hosting Database |
@@ -60,7 +62,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | ---------- | ---------- |
 | L'utente può iscriversi alla piattaforma | 1 |
 | L'utente può effettuare l'accesso alla piattaforma | 1 |
-| L'utente può inserire un annuncio, che può essere un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento o pubblicità per un evento. | 1 |
+| L'utente può inserire un annuncio (un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento, pubblicità per un evento...) | 1 |
 | L'utente può inserire delle immagini relative all'annuncio. | 1 |
 | L'utente può cancellare un annuncio | 1 |
 | L'utente può visualizzare un annuncio | 1 |
@@ -83,5 +85,5 @@ La comunicazione all'interno del team avverrà tramite Waffle e attraverso un gr
 | Compito | Studente |
 | ------- | -------- |
 | Front-End | Davide |
-| Server | Fabio |
+| Server + API | Fabio |
 | Database | Giacomo |
