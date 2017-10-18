@@ -6,6 +6,7 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 | 178263 | Giacomo | Callegari | giacomo.callegari@studenti.unitn.it |
 | 180362 | Davide | Schmidt | davide.schmidt@studenti.unitn.it |
 | 180683 | Fabio | Molignoni | fabio.molignoni@studenti.unitn.it |
+| | Fabio | Da Rolt | fabio.darolt@studenti.unitn.it |
 
 ## Vision
 
@@ -13,6 +14,7 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 * È possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
 * Google Cloud Natural Language API permette di mostrare solo gli annunci rilevanti
 * È possibile filtrare la ricerca attraverso i comandi laterali
+* È possibile accedere agli annunci anche attraverso un bot di Telegram
 ![Prodotto](https://i.imgur.com/QZ7tjn5.png)
 * Cliccando un annuncio presente nella pagina dei risultati si possono visualizzare ulteriori dettagli sul prodotto
 * È possibile commentare chiedendo ulteriori informazioni o contattare privatamente il venditore
@@ -41,6 +43,7 @@ Durante la demo della prima release verranno mostrate le principali funzionalit�
 | ------------ | -------- |
 | Node.js | Server |
 | Cloud Natural Language API | API elaborazione richiesta |
+| Telegram Bot API | API di Telegram per il bot |
 | MongoDB | Database |
 | Heroku | Deploy Server |
 | mLab | Hosting Database |
@@ -68,8 +71,9 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
 | L'utente può salvare gli annunci visti | 2 |
 | L'utente può votare l'inserzionista | 2 |
+| L'utente può consultare il sito attraverso un bot di Telegram | 2 |
 
-Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito).
+Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito e utilizzo del bot).
 
 ### Comunicazione
 La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io/fabiomolignoni/SE2 e attraverso un gruppo Telegram
@@ -79,5 +83,6 @@ La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io
 | Compito | Studente |
 | ------- | -------- |
 | Front-End | Davide |
-| Server + API | Fabio |
+| Front-End | Fabio D. |
+| Server + API | Fabio M. |
 | Database | Giacomo |
