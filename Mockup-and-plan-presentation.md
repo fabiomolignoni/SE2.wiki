@@ -3,10 +3,10 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 ### Group members
 | Matricola | Nome  | Cognome | Indirizzo email |
 | ------------- | ------------- | ------------- | ------------- |
+| 166484 | Fabio | Da Rolt | fabio.darolt@studenti.unitn.it |
 | 178263 | Giacomo | Callegari | giacomo.callegari@studenti.unitn.it |
 | 180362 | Davide | Schmidt | davide.schmidt@studenti.unitn.it |
 | 180683 | Fabio | Molignoni | fabio.molignoni@studenti.unitn.it |
-| | Fabio | Da Rolt | fabio.darolt@studenti.unitn.it |
 
 ## Vision
 
