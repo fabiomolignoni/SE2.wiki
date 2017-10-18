@@ -72,7 +72,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito).
 
 ### Comunicazione
-La comunicazione all'interno del team avverrà tramite Waffle e attraverso un gruppo Telegram
+La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io/fabiomolignoni/SE2 e attraverso un gruppo Telegram
 
 ### Suddivisione compiti
 
