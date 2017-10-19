@@ -82,7 +82,7 @@ La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io
 
 | Compito | Studente |
 | ------- | -------- |
-| Front-End | Davide |
+| Front-End + bot | Davide |
 | Front-End | Fabio D. |
 | Server + API | Fabio M. |
 | Database | Giacomo |
