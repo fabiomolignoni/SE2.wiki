@@ -28,13 +28,14 @@ Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non po
 Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email e il numero di telefono.
 
 ### Final demo
-Durante la demo della prima release verranno mostrate le principali funzionalità dell'applicazione:
+Durante la demo della prima release verranno mostrate le principali funzionalità dell'applicazione e del bot:
 * iscrizione al sito
 * accesso al sito
 * ricerca
 * ricerca con filtro
 * inserimento di un annuncio
 * eliminazione di un annuncio
+
 
 ## Components/Architecture
 
