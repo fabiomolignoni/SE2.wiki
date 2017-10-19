@@ -1,5 +1,5 @@
 # Message In A Bot
-Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata, chiedere aiuto in caso di smarrimento di un oggetto o cercare un testo scolastico di seconda mano. 
+Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata o cercare un testo scolastico di seconda mano. 
 ### Group members
 | Matricola | Nome  | Cognome | Indirizzo email |
 | ------------- | ------------- | ------------- | ------------- |
@@ -12,7 +12,6 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 
 ![Risultati](https://i.imgur.com/klbPyNn.png)
 * È possibile cercare, creare, cancellare gli annunci e inviare messaggi privati ad un utente.
-* Google Cloud Natural Language API permette di mostrare solo gli annunci rilevanti
 * È possibile filtrare la ricerca attraverso i comandi laterali
 * È possibile accedere agli annunci anche attraverso un bot di Telegram
 ![Prodotto](https://i.imgur.com/QZ7tjn5.png)
@@ -25,7 +24,7 @@ Con _Message In A Bot_ gli studenti potranno trovare più facilmente un appartam
 
 ### Acceptance strategy
 L'utente può consultare il sito e cercare un annuncio tramite la searchbar. Appariranno i post presenti nel sistema che sono correlate alla ricerca effettuata. L'utente può selezionare un'inserzione ed eventualmente contattare il creatore.  
-Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne o entrare in contatto con un venditore.
+Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne.
 Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email e il numero di telefono.
 
 ### Final demo
@@ -42,7 +41,6 @@ Durante la demo della prima release verranno mostrate le principali funzionalit�
 | Applicazione | Utilizzo |
 | ------------ | -------- |
 | Node.js | Server |
-| Cloud Natural Language API | API elaborazione richiesta |
 | Telegram Bot API | API di Telegram per il bot |
 | MongoDB | Database |
 | Heroku | Deploy Server |
@@ -58,16 +56,16 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | ---------- | ---------- |
 | L'utente può iscriversi alla piattaforma | 1 |
 | L'utente può effettuare l'accesso alla piattaforma | 1 |
-| L'utente può inserire un annuncio (un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento, pubblicità per un evento...) | 1 |
+| L'utente può inserire un annuncio (un annuncio di ricerca alloggio, richiesta di acquisto, vendita libri, un'offerta di lavoro, segnalazione di smarrimento, pubblicità per un evento) | 1 |
 | L'utente può inserire delle immagini relative all'annuncio. | 1 |
 | L'utente può cancellare un annuncio | 1 |
+| L'utente può filtrare la ricerca | 1 |
 | L'utente può visualizzare un annuncio | 1 |
 | L'utente può visualizzare gli ultimi annunci inseriti nella pagina principale del sito | 1 |
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
 | L'utente può consultare il sito attraverso un bot di Telegram | 1 |
-| L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
-| L'utente può filtrare le ricerche per luogo | 2 |
+| L'utente può mettersi in contatto con il creatore dell'annuncio attraverso la chat interna del sito | 2 |
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
 | L'utente può salvare gli annunci visti | 2 |
 | L'utente può votare l'inserzionista | 2 |
