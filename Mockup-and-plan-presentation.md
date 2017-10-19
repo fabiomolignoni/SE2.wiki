@@ -66,12 +66,13 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può cancellarsi dalla piattaforma | 1 |
 | L'utente può modificare gli annunci creati | 1 |
 | L'utente può commentare un annuncio | 1 |
+| L'utente può consultare il sito attraverso un bot di Telegram | 1 |
 | L'utente può mettersi in contatto con il creatore dell'annuncio | 2 |
 | L'utente può filtrare le ricerche per luogo | 2 |
 | L'utente può ricevere messaggi riguardanti gli annunci pubblicati | 2 |
 | L'utente può salvare gli annunci visti | 2 |
 | L'utente può votare l'inserzionista | 2 |
-| L'utente può consultare il sito attraverso un bot di Telegram | 2 |
+
 
 Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito e utilizzo del bot).
 
