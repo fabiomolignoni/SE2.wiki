@@ -74,7 +74,7 @@ La gestione dei branch nella repository di GitHub avverrà seguendo  il paradigm
 | L'utente può commentare un annuncio | 2 |
 
 
-Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (come la comunicazione interna al sito e utilizzo del bot).
+Nella suddivisone delle release si è deciso di sfruttare la prima per implementare le funzionalità di base del sito (ovvero tutta la parte relativa alla gestione degli annunci) e utilizzare la seconda per sviluppare le funzionalità avanzate (comunicazione interna al sito e integrazione Cloud Natural Language).
 
 ### Comunicazione
 La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io/fabiomolignoni/SE2 e attraverso un gruppo Telegram
@@ -85,5 +85,5 @@ La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io
 | ------- | -------- |
 | Front-End + bot | Davide |
 | Front-End | Fabio D. |
-| Server + API | Fabio M. |
+| Server + bot | Fabio M. |
 | Database | Giacomo |
