@@ -86,3 +86,6 @@ La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io
 | Front-End | Fabio D. |
 | Server + bot | Fabio M. |
 | Database | Giacomo |
+
+### API
+https://messageinabot.docs.apiary.io/
