@@ -1,4 +1,4 @@
-[Logo](https://i.imgur.com/9el8TGM.jpg)
+![Logo](https://i.imgur.com/9el8TGM.jpg)
 
 Con _Message In A BOT_ gli studenti potranno trovare più facilmente un appartamento, andare alla ricerca di una festa per la serata o cercare un testo scolastico di seconda mano. Puoi accedere a Message In A BOT in due modi:
 * attraverso il [sito web](https://fabiomolignoni.github.io/SE2/)
