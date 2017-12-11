@@ -18,6 +18,13 @@ Abbiamo deciso di fornire, oltre a un sito, anche un bot di Telgram: riteniamo i
 * La sezione "Annunci salvati" permette di visualizzare gli annunci salvati
 
 
+## Mockup Bot
+![help](https://i.imgur.com/J6U0WAe.jpg)
+* /help permette di ottenere i comandi disponibili
+![cerca](https://i.imgur.com/cu7x5Pn.jpg)
+* /cerca permette di inserire la query da cercare. Successivamente è possibile settare i vari filtri
+![contatta](https://i.imgur.com/8eQWkFK.jpg)
+* è possibile ricevere i contatti di un inserzionista
 
 ## Acceptance strategy
 L'utente può consultare il sito e cercare un annuncio tramite la searchbar. Appariranno i post presenti nel sistema che sono correlate alla ricerca effettuata. L'utente può selezionare un'inserzione ed eventualmente contattare il creatore.  
