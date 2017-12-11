@@ -1,7 +1,7 @@
 ![Logo](https://i.imgur.com/9el8TGM.jpg)
 
 Con _Message In A BOT_ gli studenti potranno trovare più facilmente un testo scolastico di seconda mano, andare alla ricerca di una festa per la serata o cercare offerte di lavoro. Puoi accedere a Message In A BOT in due modi:
-* attraverso il [sito web](https://fabiomolignoni.github.io/SE2/)
+* attraverso il [sito web](https://fabiomolignoni.github.io/SE2/index.html)
 * attraverso il [bot di Telegram](https://t.me/SE2_MessageInABOT)
 
 La gestione delle issues è stata realizzata tramite [Waffle](https://waffle.io/fabiomolignoni/SE2 )
