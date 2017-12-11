@@ -24,8 +24,9 @@ L'utente può consultare il sito e cercare un annuncio tramite la searchbar. App
 Un utente non registrato potrà accedere al sito e vedere gli annunci, ma non potrà crearne.
 Nella prima release la comunicazione tra due utenti verrà effettuata attraverso la condivisione dell'indirizzo email e il numero di telefono mentre, a partire dalla seconda, sarà fornito un sistema interno di chat.
 La parte di ricerca degli annunci potrà essere effettuata anche all'interno del bot di telegram:
-* /cerca permetterà di cercare un annuncio
-* /contatta permetterà di ricevere email ed eventualmente numero di telefono per un particolare annuncio
+* Il comando /sito mostrerà l'indirizzo con cui accedere al sito
+* Il comando /cerca permetterà di cercare un annuncio (e /continua mostrerà ulteriori risultati)
+* Sotto ad ogni annuncio, un pulsante consentirà di visualizzare indirizzo email ed eventualmente numero di telefono dell'inserzionista
 
 ## Final demo
 Durante la demo della prima release verranno mostrate le principali funzionalità dell'applicazione e del bot:
