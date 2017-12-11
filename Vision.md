@@ -24,7 +24,7 @@ Abbiamo deciso di fornire, oltre a un sito, anche un bot di Telgram: riteniamo i
 ![cerca](https://i.imgur.com/cu7x5Pn.jpg)
 * /cerca permette di inserire la query da cercare. Successivamente è possibile settare i vari filtri
 ![contatta](https://i.imgur.com/8eQWkFK.jpg)
-* è possibile ricevere i contatti di un inserzionista
+* è possibile vedere i risultati della query e scegliere se continuare a vedere altri annunci oppure contattare un utente.
 
 ## Acceptance strategy
 L'utente può consultare il sito e cercare un annuncio tramite la searchbar. Appariranno i post presenti nel sistema che sono correlate alla ricerca effettuata. L'utente può selezionare un'inserzione ed eventualmente contattare il creatore.  
