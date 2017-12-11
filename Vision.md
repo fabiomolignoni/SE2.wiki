@@ -3,7 +3,7 @@ L'intento di MessageInABOT è quello di semplificare la ricerca di annunci all'i
 
 MessageInABOT si pone quindi l'obiettivo di centralizzare la pubblicazione e la ricerca di annunci inerenti la vita universitaria, tentando quindi di fornire uno strumento più affidabile, ben organizzato e facile da consultare delle bacheche già presenti.
 
-Abbiamo deciso di fornire, oltre a un sito, anche un bot di Telgram: riteniamo infatti che tale bot possa essere molto utile a utenti più esperti, che vogliono effettuare ricerche e ottenere risposte più velocemente rispetto alla tradizionale navigazione via browser.
+Abbiamo deciso di fornire, oltre a un sito, anche un bot di Telegram: riteniamo infatti che tale bot possa essere molto utile a utenti più esperti, che vogliono effettuare ricerche e ottenere risposte più velocemente rispetto alla tradizionale navigazione via browser.
 
 ## Mockup Sito
 ![Risultati](https://i.imgur.com/klbPyNn.png)
