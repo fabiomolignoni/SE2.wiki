@@ -33,7 +33,7 @@ La comunicazione all'interno del team avverrà tramite Waffle  https://waffle.io
 | ------- | -------- |
 | Front-End | Davide |
 | Front-End | Fabio D. |
-| Server | Fabio M. |
+| Server + database | Fabio M. |
 | Database  + bot | Giacomo |
 
 Nella suddivisione dei compiti si è deciso di separarci equamente tra front-end e back-end.
